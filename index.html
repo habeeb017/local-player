@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Local Player</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 32px 16px;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+    }
+    h1 { margin-top: 0; font-size: 1.85rem; }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.2rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li { color: #e2e8f0; }
+    .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 24px; }
+    code {
+      background: rgba(15, 23, 42, 0.7);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--accent);
+      font-size: 0.92em;
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — Local Player</h1>
+    <p class="meta">Effective Date: December 22, 2026 &bull; Package: <code>app.localplayer</code></p>
+
+    <h2>1. Overview</h2>
+    <p>Local Player is designed with privacy as a core principle. We do <strong>not</strong> run ads, analytics, crash-reporting trackers, or cloud sync servers.</p>
+
+    <h2>2. Information We Do Not Collect</h2>
+    <p>Local Player does <strong>not</strong> collect, transmit, sell, or share personal information, viewing history, file names, or device identifiers with the developer or third parties.</p>
+
+    <h2>3. Data Stored Locally on Your Device</h2>
+    <p>All app data remains strictly inside your device's private app storage:</p>
+    <ul>
+      <li><strong>Playback History &amp; Preferences:</strong> Resume positions, selected audio/subtitle tracks, playback speed, aspect ratio, subtitle appearance, saved brightness/volume, favourites, and hidden device preferences.</li>
+      <li><strong>SMB Server Credentials:</strong> Server address, port, username, and password are stored locally and encrypted with <strong>Android Keystore (AES-256-GCM)</strong>.</li>
+    </ul>
+    <p>Uninstalling the app or clearing app storage permanently deletes all stored data.</p>
+
+    <h2>4. Permissions Used</h2>
+    <ul>
+      <li><code>READ_MEDIA_VIDEO</code> / <code>READ_EXTERNAL_STORAGE</code>: Required to discover and play videos from your device storage.</li>
+      <li><code>MANAGE_EXTERNAL_STORAGE</code> (optional): Browsing and playback work without it. Only requested at runtime when you explicitly initiate a Copy, Move, or Create Folder operation on local/USB storage.</li>
+      <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Used solely to connect directly to user-configured local SMBv2/SMBv3 network servers and Google Play Billing / In-App Updates.</li>
+    </ul>
+
+    <h2>5. In-App Purchases &amp; Updates</h2>
+    <p>Optional purchases (14-day free trial followed by a one-time ₹10 INR unlock) and app updates are processed directly by <strong>Google Play</strong>. We do not receive or store payment card or billing details.</p>
+
+    <h2>6. Open-Source Notices</h2>
+    <p>Local Player uses <code>org.jellyfin.media3:media3-ffmpeg-decoder</code> (GPL-3.0, audio-only decoding), AndroidX Media3 / Room / DataStore / Compose (Apache 2.0), SMBJ (Apache 2.0), and Coil (Apache 2.0).</p>
+
+    <h2>7. Contact</h2>
+    <p>If you have any questions about this Privacy Policy, please contact: <a href="mailto:habeebprahman018@gmail.com">habeebprahman018@gmail.com</a></p>
+
+    <footer>&copy; 2026 Habeeb Rahman &mdash; Local Player (<code>app.localplayer</code>)</footer>
+  </main>
+</body>
+</html>
