@@ -63,10 +63,10 @@
     <p class="meta">Effective Date: December 22, 2026 &bull; Package: <code>app.localplayer</code></p>
 
     <h2>1. Overview</h2>
-    <p>Local Player is designed with privacy as a core principle. We do <strong>not</strong> run ads, analytics, crash-reporting trackers, or cloud sync servers.</p>
+    <p>Local Player is designed with privacy as a core principle. We do <strong>not</strong> run cloud sync servers, sell user data, or track your video viewing history. Free-tier phone/tablet users see a single banner ad inside <strong>Settings only</strong> (never during playback or browsing), powered by Google AdMob.</p>
 
     <h2>2. Information We Do Not Collect</h2>
-    <p>Local Player does <strong>not</strong> collect, transmit, sell, or share personal information, viewing history, file names, or device identifiers with the developer or third parties.</p>
+    <p>The developer does <strong>not</strong> collect, transmit, sell, or share personal information, viewing history, file names, or media content. Third-party SDKs used for monetization (Google Play Billing and Google AdMob) may process standard technical identifiers such as purchase tokens and the Android Advertising ID as described below.</p>
 
     <h2>3. Data Stored Locally on Your Device</h2>
     <p>All app data remains strictly inside your device's private app storage:</p>
@@ -80,17 +80,18 @@
     <ul>
       <li><code>READ_MEDIA_VIDEO</code> / <code>READ_EXTERNAL_STORAGE</code>: Required to discover and play videos from your device storage.</li>
       <li><code>MANAGE_EXTERNAL_STORAGE</code> (optional): Browsing and playback work without it. Only requested at runtime when you explicitly initiate a Copy, Move, or Create Folder operation on local/USB storage.</li>
-      <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Used solely to connect directly to user-configured local SMBv2/SMBv3 network servers and Google Play Billing / In-App Updates.</li>
+      <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Used to connect directly to user-configured local SMBv2/SMBv3 and WebDAV servers, run the optional built-in local media server, and load Google Play Billing / Settings-only AdMob requests.</li>
+      <li><code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_DATA_SYNC</code> &amp; <code>WAKE_LOCK</code>: Used solely while the user explicitly runs the built-in local media server so streaming does not stall when the screen turns off.</li>
     </ul>
 
-    <h2>5. In-App Purchases &amp; Updates</h2>
-    <p>Optional purchases (14-day free trial followed by a one-time ₹10 INR unlock) and app updates are processed directly by <strong>Google Play</strong>. We do not receive or store payment card or billing details.</p>
+    <h2>5. In-App Purchases &amp; Settings-Only Ads</h2>
+    <p>Local Player is free to download with zero ads during video playback or browsing. An optional one-time <strong>₹10 INR</strong> in-app purchase (<code>local_player_full_unlock</code>) processed by <strong>Google Play Billing</strong> permanently unlocks the full version and removes the banner ad shown inside Settings for free phone/tablet users (Android TV displays no ads). We never receive or store payment card details. For free phone/tablet users, <strong>Google AdMob</strong> may use the Android Advertising ID and basic device diagnostics to serve the Settings banner; see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
 
     <h2>6. Open-Source Notices</h2>
     <p>Local Player uses <code>org.jellyfin.media3:media3-ffmpeg-decoder</code> (GPL-3.0, audio-only decoding), AndroidX Media3 / Room / DataStore / Compose (Apache 2.0), SMBJ (Apache 2.0), and Coil (Apache 2.0).</p>
 
     <h2>7. Contact</h2>
-    <p>If you have any questions about this Privacy Policy, please contact: <a href="mailto:habeebprahman018@gmail.com">habeebprahman018@gmail.com</a></p>
+    <p>If you have any questions about this Privacy Policy, please contact: <a href="mailto:contact.localplayer@gmail.com">habeebprahman018@gmail.com</a></p>
 
     <footer>&copy; 2026 Habeeb Rahman &mdash; Local Player (<code>app.localplayer</code>)</footer>
   </main>
