@@ -66,7 +66,7 @@
     <p>Local Player is designed with privacy as a core principle. We do <strong>not</strong> run cloud sync servers, sell user data, or track your video viewing history. Free-tier phone/tablet users see a banner ad inside <strong>Settings and at the bottom of Home</strong> (never during video playback), powered by Google AdMob.</p>
 
     <h2>2. Information We Do Not Collect</h2>
-    <p>The developer does <strong>not</strong> collect, transmit, sell, or share personal information, viewing history, file names, or media content. Third-party SDKs used for monetization (Google Play Billing and Google AdMob) may process standard technical identifiers such as purchase tokens and the Android Advertising ID as described below.</p>
+    <p>The developer does <strong>not</strong> collect, transmit, sell, or share personal information, viewing history, file names, or media content. Third-party SDKs used for monetization and stability (Google Play Billing, Google AdMob, and Firebase Crashlytics) may process standard technical identifiers such as purchase tokens, the Android Advertising ID, and anonymous crash diagnostics as described below.</p>
 
     <h2>3. Data Stored Locally on Your Device</h2>
     <p>All app data remains strictly inside your device's private app storage:</p>
@@ -85,11 +85,11 @@
       <li><code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_DATA_SYNC</code> &amp; <code>WAKE_LOCK</code>: Used solely while the user explicitly runs the built-in local media server so streaming does not stall when the screen turns off.</li>
     </ul>
 
-    <h2>5. In-App Purchases &amp; Banner Ads</h2>
-    <p>Local Player is free to download with zero ads during video playback. An optional one-time in-app purchase (<code>local_player_full_unlock</code>) processed by <strong>Google Play Billing</strong> permanently unlocks the full version and removes the banner ads shown inside Settings and at the bottom of Home for free phone/tablet users (Android TV displays no ads). We never receive or store payment card details. For free phone/tablet users, <strong>Google AdMob</strong> may use the Android Advertising ID and basic device diagnostics to serve the banner ads; see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+    <h2>5. In-App Purchases, Banner Ads &amp; Crash Diagnostics</h2>
+    <p>Local Player is free to download with zero ads during video playback. An optional one-time in-app purchase (<code>local_player_full_unlock</code>) processed by <strong>Google Play Billing</strong> permanently unlocks the full version and removes the banner ads shown inside Settings and at the bottom of Home for free phone/tablet users (Android TV displays no ads). We never receive or store payment card details. For free phone/tablet users, <strong>Google AdMob</strong> may use the Android Advertising ID and basic device diagnostics to serve the banner ads. The app also uses <strong>Firebase Crashlytics</strong> (crash-only, with Google Analytics disabled) to receive anonymous crash logs, stack traces, and basic device info (model, OS version, app version) solely to fix crashes — no video names, viewing history, or server credentials are sent. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
 
     <h2>6. Open-Source Notices</h2>
-    <p>Local Player uses <code>org.jellyfin.media3:media3-ffmpeg-decoder</code> (GPL-3.0, audio-only decoding), AndroidX Media3 / Room / DataStore / Compose (Apache 2.0), SMBJ (Apache 2.0), and Coil (Apache 2.0).</p>
+    <p>Local Player uses <code>org.jellyfin.media3:media3-ffmpeg-decoder</code> (GPL-3.0, audio-only decoding), AndroidX Media3 / Room / DataStore / Compose (Apache 2.0), SMBJ (Apache 2.0), Coil (Apache 2.0), and Firebase Crashlytics (Apache 2.0).</p>
 
     <h2>7. Contact</h2>
     <p>If you have any questions about this Privacy Policy, please contact: <a href="mailto:contact.localplayer@gmail.com">contact.localplayer@gmail.com</a></p>
