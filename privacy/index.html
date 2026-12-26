@@ -81,6 +81,7 @@
       <li><code>READ_MEDIA_VIDEO</code> / <code>READ_EXTERNAL_STORAGE</code>: Required to discover and play videos from your device storage.</li>
       <li><code>MANAGE_EXTERNAL_STORAGE</code> (optional): Browsing and playback work without it. Only requested when you copy, move, delete files, create folders, enable Media Server deletes, or restore TV backups from the <code>Local Player</code> folder.</li>
       <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Used to connect directly to user-configured local SMBv2/SMBv3 and WebDAV servers, run the optional built-in local media server, and load Google Play Billing / AdMob requests.</li>
+      <li><code>ACCESS_LOCAL_NETWORK</code> (Android 17+): Requested only when you use local network features (SMB/WebDAV clients or the built-in Media Server) so the app can reach devices on your LAN.</li>
       <li><code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_DATA_SYNC</code> &amp; <code>WAKE_LOCK</code>: Used solely while the user explicitly runs the built-in local media server so streaming does not stall when the screen turns off.</li>
     </ul>
 
@@ -91,7 +92,7 @@
     <p>Local Player uses <code>org.jellyfin.media3:media3-ffmpeg-decoder</code> (GPL-3.0, audio-only decoding), AndroidX Media3 / Room / DataStore / Compose (Apache 2.0), SMBJ (Apache 2.0), and Coil (Apache 2.0).</p>
 
     <h2>7. Contact</h2>
-    <p>If you have any questions about this Privacy Policy, please contact: <a href="mailto:contact.localplayer@gmail.com">habeebprahman018@gmail.com</a></p>
+    <p>If you have any questions about this Privacy Policy, please contact: <a href="mailto:contact.localplayer@gmail.com">contact.localplayer@gmail.com</a></p>
 
     <footer>&copy; 2026 Habeeb Rahman &mdash; Local Player (<code>app.localplayer</code>)</footer>
   </main>
