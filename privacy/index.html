@@ -63,7 +63,7 @@
     <p class="meta">Effective Date: December 22, 2026 &bull; Package: <code>app.localplayer</code></p>
 
     <h2>1. Overview</h2>
-    <p>Local Player is designed with privacy as a core principle. We do <strong>not</strong> run cloud sync servers, sell user data, or track your video viewing history. Free-tier phone/tablet users see a single banner ad inside <strong>Settings only</strong> (never during playback or browsing), powered by Google AdMob.</p>
+    <p>Local Player is designed with privacy as a core principle. We do <strong>not</strong> run cloud sync servers, sell user data, or track your video viewing history. Free-tier phone/tablet users see a banner ad inside <strong>Settings and at the bottom of Home</strong> (never during video playback), powered by Google AdMob.</p>
 
     <h2>2. Information We Do Not Collect</h2>
     <p>The developer does <strong>not</strong> collect, transmit, sell, or share personal information, viewing history, file names, or media content. Third-party SDKs used for monetization (Google Play Billing and Google AdMob) may process standard technical identifiers such as purchase tokens and the Android Advertising ID as described below.</p>
@@ -72,20 +72,20 @@
     <p>All app data remains strictly inside your device's private app storage:</p>
     <ul>
       <li><strong>Playback History &amp; Preferences:</strong> Resume positions, selected audio/subtitle tracks, playback speed, aspect ratio, subtitle appearance, saved brightness/volume, favourites, and hidden device preferences.</li>
-      <li><strong>SMB Server Credentials:</strong> Server address, port, username, and password are stored locally and encrypted with <strong>Android Keystore (AES-256-GCM)</strong>.</li>
+      <li><strong>Server Credentials:</strong> SMB, WebDAV, and built-in Media Server passwords are stored locally and encrypted with <strong>Android Keystore (AES-256-GCM)</strong>.</li>
     </ul>
     <p>Uninstalling the app or clearing app storage permanently deletes all stored data.</p>
 
     <h2>4. Permissions Used</h2>
     <ul>
       <li><code>READ_MEDIA_VIDEO</code> / <code>READ_EXTERNAL_STORAGE</code>: Required to discover and play videos from your device storage.</li>
-      <li><code>MANAGE_EXTERNAL_STORAGE</code> (optional): Browsing and playback work without it. Only requested at runtime when you explicitly initiate a Copy, Move, or Create Folder operation on local/USB storage.</li>
-      <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Used to connect directly to user-configured local SMBv2/SMBv3 and WebDAV servers, run the optional built-in local media server, and load Google Play Billing / Settings-only AdMob requests.</li>
+      <li><code>MANAGE_EXTERNAL_STORAGE</code> (optional): Browsing and playback work without it. Only requested when you copy, move, delete files, create folders, enable Media Server deletes, or restore TV backups from the <code>Local Player</code> folder.</li>
+      <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Used to connect directly to user-configured local SMBv2/SMBv3 and WebDAV servers, run the optional built-in local media server, and load Google Play Billing / AdMob requests.</li>
       <li><code>FOREGROUND_SERVICE</code> / <code>FOREGROUND_SERVICE_DATA_SYNC</code> &amp; <code>WAKE_LOCK</code>: Used solely while the user explicitly runs the built-in local media server so streaming does not stall when the screen turns off.</li>
     </ul>
 
-    <h2>5. In-App Purchases &amp; Settings-Only Ads</h2>
-    <p>Local Player is free to download with zero ads during video playback or browsing. An optional one-time <strong>₹10 INR</strong> in-app purchase (<code>local_player_full_unlock</code>) processed by <strong>Google Play Billing</strong> permanently unlocks the full version and removes the banner ad shown inside Settings for free phone/tablet users (Android TV displays no ads). We never receive or store payment card details. For free phone/tablet users, <strong>Google AdMob</strong> may use the Android Advertising ID and basic device diagnostics to serve the Settings banner; see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+    <h2>5. In-App Purchases &amp; Banner Ads</h2>
+    <p>Local Player is free to download with zero ads during video playback. An optional one-time in-app purchase (<code>local_player_full_unlock</code>) processed by <strong>Google Play Billing</strong> permanently unlocks the full version and removes the banner ads shown inside Settings and at the bottom of Home for free phone/tablet users (Android TV displays no ads). We never receive or store payment card details. For free phone/tablet users, <strong>Google AdMob</strong> may use the Android Advertising ID and basic device diagnostics to serve the banner ads; see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
 
     <h2>6. Open-Source Notices</h2>
     <p>Local Player uses <code>org.jellyfin.media3:media3-ffmpeg-decoder</code> (GPL-3.0, audio-only decoding), AndroidX Media3 / Room / DataStore / Compose (Apache 2.0), SMBJ (Apache 2.0), and Coil (Apache 2.0).</p>
